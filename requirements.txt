@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.0
+# matplotlib>=3.9 is needed for the tick_labels argument of boxplot
+matplotlib>=3.9
+# scikit-learn>=1.4 is needed for root_mean_squared_error
+# (OneHotEncoder min_frequency needs >=1.1)
+scikit-learn>=1.4
+jupyter
